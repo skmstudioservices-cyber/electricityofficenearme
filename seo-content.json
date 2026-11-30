@@ -1,0 +1,74 @@
+{
+  "origin": "https://electricityofficenearme.pages.dev",
+  "siteName": "Electricity Offices Near Me",
+  "slug": "electricity-office-billing-outage-complaint-guide",
+  "categoryLabel": "electricity office",
+  "kicker": "Electricity consumer services",
+  "title": "Electricity Office Guide: New Connections, Bills, Outages and Consumer Complaints",
+  "description": "Prepare for an electricity office visit with a checklist for connections, billing corrections, meter issues, outages and consumer grievance escalation in India.",
+  "intro": "Electricity distribution services are managed by the local DISCOM and state regulator. An office directory helps you find a service point, but online portals and call centres may handle many requests. Use your bill to identify the correct DISCOM and official complaint channel.",
+  "guideCardTitle": "Electricity office guide: bills, outages and complaints",
+  "guideCardDescription": "Find the correct DISCOM service route and keep a record of each consumer request.",
+  "sections": [
+    {
+      "heading": "Identify your distribution company and service area",
+      "body": "The correct office usually depends on the service address and distribution area, not simply the nearest government building. Read the DISCOM name, consumer account number and subdivision details printed on your electricity bill. Use the official DISCOM portal or bill contact information to find the right service centre.",
+      "points": [
+        "Check the DISCOM and subdivision printed on the bill.",
+        "Confirm whether the request can be submitted online or at a counter.",
+        "Keep the consumer number and service address ready.",
+        "Use only the official payment and complaint links shown by the DISCOM."
+      ]
+    },
+    {
+      "heading": "Prepare for common consumer requests",
+      "body": "New connection, name or address change, load change, meter replacement, bill correction and reconnection each have their own process. Prepare the last bill, application reference, meter reading or photographs as applicable. Ask for a service request number and the expected response process when submitting a complaint.",
+      "points": [
+        "Keep copies of bills, payment receipts and previous complaint numbers.",
+        "Photograph the meter reading when reporting a billing concern.",
+        "Ask whether an inspection or site visit is required.",
+        "Record the service request number and submission date."
+      ]
+    },
+    {
+      "heading": "Report outages and escalate unresolved issues",
+      "body": "For a no-supply complaint, use the DISCOM's official call centre or app. The Ministry of Power has referred to the short code 1912 for consumer access to distribution-company customer care; confirm availability and routing with your local utility. If a complaint remains unresolved, check the state's Consumer Grievance Redressal Forum and Electricity Ombudsman procedure.",
+      "points": [
+        "Use the DISCOM's official outage or complaint channel.",
+        "Never touch fallen wires, damaged poles or exposed electrical equipment.",
+        "Keep the complaint acknowledgement and updates.",
+        "Follow the state regulator's published grievance escalation process."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which office should I visit for an electricity bill correction?",
+      "a": "Identify the DISCOM and subdivision on your bill, then use its official portal or service-centre directory. The nearest building may not handle your connection."
+    },
+    {
+      "q": "Can I report a power outage by phone in India?",
+      "a": "Many DISCOMs provide call-centre support. The Ministry of Power has referenced the short code 1912 for consumer access to utility customer care; confirm the current route with your local DISCOM."
+    },
+    {
+      "q": "What should I keep when disputing a bill?",
+      "a": "Keep the bill, payment receipts, meter reading, relevant photographs and all service request numbers. Use the official DISCOM grievance channel."
+    },
+    {
+      "q": "What should I do if I see a fallen electricity wire?",
+      "a": "Keep away, warn others from a safe distance and contact the local utility or emergency services. Never touch the wire or nearby objects."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Power — Electricity (Rights of Consumers) Rules",
+      "url": "https://powermin.gov.in/sites/default/files/webform/notices/Consumers_Rules_2020.pdf",
+      "note": "Official rules covering consumer services and grievance mechanisms."
+    },
+    {
+      "label": "Ministry of Power",
+      "url": "https://www.powermin.gov.in/",
+      "note": "Official power-sector information."
+    }
+  ]
+}
