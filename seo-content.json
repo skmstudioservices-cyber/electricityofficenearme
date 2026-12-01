@@ -70,5 +70,71 @@
       "url": "https://www.powermin.gov.in/",
       "note": "Official power-sector information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "electricity-bill-outage-complaint-and-service-request-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "electricity office",
+      "title": "Electricity Office Visit: Bill Corrections, Outage Complaints and Service Requests",
+      "description": "Prepare for an electricity-office visit with the right account details, bill records, complaint references and official utility contacts.",
+      "intro": "A nearby electricity office listing may help you locate a service centre, but it does not confirm that the office handles your connection or that a power outage is being addressed there. Identify your local distribution company and use its official channels first where possible.",
+      "sections": [
+        {
+          "heading": "Identify the correct electricity provider",
+          "body": "Electricity distribution is handled by the utility assigned to your area. Check the name on your bill and confirm the relevant subdivision or customer-service office. A map may show a nearby power facility that is not a public service counter, so verify the office address and purpose before travelling.",
+          "points": [
+            "Use the provider name and consumer number shown on your bill.",
+            "Confirm the office handles your locality and type of request.",
+            "Check the official utility website for service-centre details."
+          ]
+        },
+        {
+          "heading": "Prepare evidence for a bill or connection request",
+          "body": "For a billing correction, meter issue, new connection or name change, organise recent bills, consumer details and any documents requested by the utility. Take copies of prior payments and complaint references. Do not hand over original records unless the utility's official process requires verification.",
+          "points": [
+            "Carry the latest bill and consumer/account number.",
+            "Keep payment receipts, meter photos or earlier complaint references when relevant.",
+            "Check the utility's document list before visiting."
+          ]
+        },
+        {
+          "heading": "Report outages and track complaints",
+          "body": "For an outage or electrical hazard, use the utility's published helpline or emergency reporting channel rather than relying only on an office visit. Record the complaint number and time. Stay away from fallen wires, damaged equipment or flooded electrical areas and report hazards to the utility or emergency service.",
+          "points": [
+            "Use the official outage or fault-reporting channel.",
+            "Save the complaint reference and follow-up details.",
+            "Never approach fallen wires or damaged electrical equipment."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I find the electricity office for my connection?",
+          "a": "Check the distribution utility and subdivision printed on your bill, then confirm the service-centre address through the utility's official website."
+        },
+        {
+          "q": "Should I visit an office to report a power outage?",
+          "a": "Use the utility's official outage helpline or digital complaint channel first, particularly for urgent faults or safety hazards."
+        },
+        {
+          "q": "What should I take for a billing complaint?",
+          "a": "Keep your consumer number, latest bill, payment records and any prior complaint reference. Check the utility's current document requirements."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Power — Electricity (Rights of Consumers) Rules",
+          "url": "https://powermin.gov.in/sites/default/files/webform/notices/Consumers_Rules_2020.pdf",
+          "note": "Official rules covering consumer services and grievance mechanisms."
+        },
+        {
+          "label": "Ministry of Power",
+          "url": "https://www.powermin.gov.in/",
+          "note": "Official power-sector information."
+        }
+      ]
+    }
   ]
 }
